@@ -1,0 +1,7 @@
+{
+  "versionCode": 9,
+  "versionName": "0.9",
+  "apkUrl": "https://raw.githubusercontent.com/eladsprung-cell/shirit-releases/main/Shirit.apk",
+  "sha256": "77ede21d29edafc1793d0876e9903b2dbf9c0f11bdc2d93c84359ae64c169450",
+  "notes": "עדכונים מתוך האפליקציה: מעכשיו אפשר להתעדכן בלחיצה, בלי לקבל קובץ. ההתראה מופיעה רק כשמתנגן שיר."
+}
